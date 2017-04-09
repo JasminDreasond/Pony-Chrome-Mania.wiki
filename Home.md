@@ -18,4 +18,10 @@ http://jackiedreasond.deviantart.com/art/P-C-M-Desktop-Ponies-Code-Available-615
 http://jackiedreasond.deviantart.com/art/P-C-M-Source-Whitelist-615934394<br/><br/>
 
 <img src="http://orig15.deviantart.net/58c0/f/2016/169/3/8/work_with_auto_reverse_by_jackiedreasond-da6pfxp.png"/><br/>
-http://jackiedreasond.deviantart.com/art/P-C-M-Work-with-Auto-Reverse-615926509
+http://jackiedreasond.deviantart.com/art/P-C-M-Work-with-Auto-Reverse-615926509<br/><br/>
+
+
+<strong>Logo:</strong><br/><br/>
+
+<img src="http://orig14.deviantart.net/2ea0/f/2016/105/4/9/iconhd_by_jackiedreasond-d9z173j.png"/><br/>
+http://jackiedreasond.deviantart.com/art/Pony-Chrome-Mania-Logo-603037999
