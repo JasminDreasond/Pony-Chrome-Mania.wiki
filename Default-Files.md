@@ -4,6 +4,8 @@
 <p>
 Use this link in your extension <a href="https://chrome.google.com/webstore/detail/pony-chrome-mania/gmphnjfkihomohapbllmipeojnecjijc" target="_blank">Pony Chrome Mania</a>:<br/>
 
+https://github.com/JackieApkon/Browser-Ponies<br/>
+
 <strong>Normal Files:</strong><br/><br/>
 
 Pony List: <strong>https://jackieapkon.github.io/Browser-Ponies/pc_m/Normal/desktopponies.txt</strong><br/>
