@@ -24,4 +24,6 @@ Sandbox (Download): <strong><a href="https://jackieapkon.github.io/Browser-Ponie
 <strong>Credits</strong><br/>
 
 Font: Equestria por Pixel Sagas<br/>
-http://www.deviantart.com/users/outgoing?http://www.dafont.com/pt/equestria.font
+http://www.dafont.com/pt/equestria.fonts<br/><br/>
+
+The artwork used is from the Ponychan fork of Desktop Ponies, My Little Pony: Friendship Is Magic is © by Hasbro and Lauren Faust.
