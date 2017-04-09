@@ -2,9 +2,8 @@
 
 <h2>Pony Chrome Mania - Files</h2>
 <p>
-Use this link in your extension <a href="https://chrome.google.com/webstore/detail/pony-chrome-mania/gmphnjfkihomohapbllmipeojnecjijc" target="_blank">Pony Chrome Mania</a>:<br/>
-
 https://github.com/JackieApkon/Browser-Ponies<br/>
+Use this link in your extension <a href="https://chrome.google.com/webstore/detail/pony-chrome-mania/gmphnjfkihomohapbllmipeojnecjijc" target="_blank">Pony Chrome Mania</a>:<br/>
 
 <strong>Normal Files:</strong><br/><br/>
 
